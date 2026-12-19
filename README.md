@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0049-group-anagrams) |
+| [0125-valid-palindrome](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0125-valid-palindrome) |
 ## Trie
 |  |
 | ------- |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0125-valid-palindrome) |
 ## Hash Table
 |  |
 | ------- |
