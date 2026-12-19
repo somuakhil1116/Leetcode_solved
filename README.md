@@ -64,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0231-power-of-two) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
