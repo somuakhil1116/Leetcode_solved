@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0485-max-consecutive-ones) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [4038-count-integers-appearing-in-a-single-block](https://github.com/somuakhil1116/Leetcode_solved/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## String
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0242-valid-anagram) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [4038-count-integers-appearing-in-a-single-block](https://github.com/somuakhil1116/Leetcode_solved/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Sorting
 |  |
 | ------- |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [4038-count-integers-appearing-in-a-single-block](https://github.com/somuakhil1116/Leetcode_solved/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Greedy
 |  |
 | ------- |
