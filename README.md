@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1903-largest-odd-number-in-string) |
+| [4039-sum-of-decoded-numbers](https://github.com/somuakhil1116/Leetcode_solved/tree/master/4039-sum-of-decoded-numbers) |
 ## Array
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0485-max-consecutive-ones) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/somuakhil1116/Leetcode_solved/tree/master/4038-count-integers-appearing-in-a-single-block) |
+| [4039-sum-of-decoded-numbers](https://github.com/somuakhil1116/Leetcode_solved/tree/master/4039-sum-of-decoded-numbers) |
 ## String
 |  |
 | ------- |
@@ -128,4 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1903-largest-odd-number-in-string) |
+## Simulation
+|  |
+| ------- |
+| [4039-sum-of-decoded-numbers](https://github.com/somuakhil1116/Leetcode_solved/tree/master/4039-sum-of-decoded-numbers) |
 <!---LeetCode Topics End-->
