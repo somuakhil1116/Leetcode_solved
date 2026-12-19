@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0509-fibonacci-number) |
+| [1903-largest-odd-number-in-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1903-largest-odd-number-in-string) |
 ## Array
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1903-largest-odd-number-in-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
 |  |
 | ------- |
@@ -119,4 +121,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1781-sum-of-beauty-of-all-substrings) |
+## Greedy
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
