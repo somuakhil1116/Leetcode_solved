@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0344-reverse-string) |
 | [0796-rotate-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0796-rotate-string) |
 | [0925-long-pressed-name](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0925-long-pressed-name) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Trie
 |  |
 | ------- |
@@ -100,4 +101,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0796-rotate-string) |
+## Stack
+|  |
+| ------- |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 <!---LeetCode Topics End-->
