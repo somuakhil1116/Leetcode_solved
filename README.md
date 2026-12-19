@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0344-reverse-string) |
 | [0796-rotate-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0796-rotate-string) |
+| [0925-long-pressed-name](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0925-long-pressed-name) |
 ## Trie
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0344-reverse-string) |
+| [0925-long-pressed-name](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0925-long-pressed-name) |
 ## Hash Table
 |  |
 | ------- |
