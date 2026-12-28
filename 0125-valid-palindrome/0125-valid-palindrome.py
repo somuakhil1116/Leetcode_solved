@@ -1,10 +1,7 @@
 class Solution:
-    def isPalindrome(self, s):
-        s=s.lower()
-
-        new=""
-        for ch in s:
-            if ch.isalnum():
-                new +=ch
-
-        return new==new[::-1]
+    def isPalindrome(self, s: str) -> bool:
+        cleaned=[charecter.lower() for charecter in s if charecter.isalnum()]
+        if cleaned==cleaned[::-1]:
+            return True
+        else:
+            return False
