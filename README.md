@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0485-max-consecutive-ones) |
+| [0977-squares-of-a-sorted-array](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0977-squares-of-a-sorted-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/somuakhil1116/Leetcode_solved/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/somuakhil1116/Leetcode_solved/tree/master/4038-count-integers-appearing-in-a-single-block) |
 | [4039-sum-of-decoded-numbers](https://github.com/somuakhil1116/Leetcode_solved/tree/master/4039-sum-of-decoded-numbers) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0344-reverse-string) |
 | [0925-long-pressed-name](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0925-long-pressed-name) |
+| [0977-squares-of-a-sorted-array](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0242-valid-anagram) |
+| [0977-squares-of-a-sorted-array](https://github.com/somuakhil1116/Leetcode_solved/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
 |  |
 | ------- |
