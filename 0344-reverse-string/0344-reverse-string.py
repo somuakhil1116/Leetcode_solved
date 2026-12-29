@@ -1,12 +1,20 @@
 class Solution:
-    def reverseString(self, s: List[str]) -> None:
-        left=0
-        right=len(s)-1
+    def reverseString(self,s):
+        i=0
+        j=len(s)-1
 
-        while left<right:
-            temp=s[left]
-            s[left]=s[right]
-            s[right]=temp
+        while i<j:
+            s[i],s[j]=s[j],s[i]
 
-            left=left+1
-            right=right-1
+            i+=1
+            j-=1
+
+
+
+""" Remember this pattern
+For reversing an array:
+- i = 0 → start.
+- j = len(s) - 1 → end.
+- Swap s[i] and s[j].
+- i += 1, j -= 1.
+- Stop when i >= j."""
